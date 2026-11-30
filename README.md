@@ -10,8 +10,8 @@ Reproducible benchmark comparing **JSON (UTF-8)**, **JSON + Base64**, **JSON + Z
 - **Contact:** zarifovulugbek707@gmail.com
 
 ## Environment
-- **Runtime:** Termux / Python 3 (`[укажите версию Python, например: Python 3.12.x]`)
-- **Device:** `[укажите модель смартфона и версию Android]`
+- **Runtime:** Termux / Python 3. 12
+- **Device:** honor x 7 d Android 15
 - **Dependencies:** Python standard library only (`json`, `pickle`, `zlib`, `base64`, `csv`, `time`)
 
 ## How to Run
